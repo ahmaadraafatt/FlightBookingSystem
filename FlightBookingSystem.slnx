@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="FlightBookingSystem.Api/FlightBookingSystem.Api.csproj" />
+  <Project Path="FlightBookingSystem.Core/FlightBookingSystem.Core.csproj" />
+  <Project Path="FlightBookingSystem.Infrastructure/FlightBookingSystem.Infrastructure.csproj" />
+</Solution>
